@@ -1,0 +1,10 @@
+/* ===================================================
+   NagrikSeva AI — Main CSS Aggregator
+   =================================================== */
+
+@import './variables.css';
+@import './base.css';
+@import './animations.css';
+@import './components.css';
+@import './views.css';
+@import './map.css';

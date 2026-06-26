@@ -1,0 +1,99 @@
+/* ===================================================
+   NagrikSeva AI — CSS Design Tokens / Variables
+   =================================================== */
+
+:root {
+  /* === Background Palette === */
+  --bg-primary:       #0f1117;
+  --bg-secondary:     #1a1d2e;
+  --bg-tertiary:      #22263a;
+  --bg-glass:         rgba(26, 29, 46, 0.75);
+  --bg-glass-light:   rgba(255,255,255,0.04);
+  --bg-card:          #181b2c;
+  --bg-input:         #12151f;
+
+  /* === Text === */
+  --text-primary:     #f0f0f5;
+  --text-secondary:   #8b8fa3;
+  --text-muted:       #555870;
+  --text-inverse:     #0f1117;
+
+  /* === Accent === */
+  --accent-primary:   #6366f1;
+  --accent-secondary: #8b5cf6;
+  --accent-tertiary:  #a855f7;
+  --accent-glow:      rgba(99,102,241,0.35);
+
+  /* === Severity Colors === */
+  --severity-critical: #ef4444;
+  --severity-high:     #f97316;
+  --severity-medium:   #eab308;
+  --severity-low:      #22c55e;
+
+  /* === Category Colors === */
+  --cat-roads:       #f97316;
+  --cat-water:       #3b82f6;
+  --cat-sanitation:  #22c55e;
+  --cat-electrical:  #eab308;
+  --cat-safety:      #ef4444;
+  --cat-other:       #8b5cf6;
+
+  /* === Status Colors === */
+  --status-reported:   #f97316;
+  --status-verified:   #3b82f6;
+  --status-inprogress: #eab308;
+  --status-resolved:   #22c55e;
+
+  /* === Gradients === */
+  --gradient-hero:   linear-gradient(135deg, #6366f1, #8b5cf6, #a855f7);
+  --gradient-card:   linear-gradient(135deg, rgba(99,102,241,0.15), rgba(139,92,246,0.05));
+  --gradient-glow:   radial-gradient(ellipse at center, rgba(99,102,241,0.2) 0%, transparent 70%);
+
+  /* === Borders === */
+  --border-color:    rgba(99,102,241,0.2);
+  --border-subtle:   rgba(255,255,255,0.06);
+  --border-glass:    rgba(255,255,255,0.1);
+
+  /* === Spacing === */
+  --space-xs:  4px;
+  --space-sm:  8px;
+  --space-md:  16px;
+  --space-lg:  24px;
+  --space-xl:  32px;
+  --space-2xl: 48px;
+  --space-3xl: 64px;
+
+  /* === Border Radius === */
+  --radius-sm:   6px;
+  --radius-md:   12px;
+  --radius-lg:   16px;
+  --radius-xl:   24px;
+  --radius-full: 9999px;
+
+  /* === Typography === */
+  --font-heading: 'Outfit', sans-serif;
+  --font-body:    'Inter', sans-serif;
+  --font-mono:    'JetBrains Mono', monospace;
+
+  /* === Shadows === */
+  --shadow-sm:    0 2px 8px rgba(0,0,0,0.4);
+  --shadow-md:    0 4px 24px rgba(0,0,0,0.5);
+  --shadow-lg:    0 8px 48px rgba(0,0,0,0.6);
+  --shadow-glow:  0 0 32px rgba(99,102,241,0.3);
+  --shadow-card:  0 4px 24px rgba(0,0,0,0.4), 0 0 0 1px rgba(99,102,241,0.12);
+
+  /* === Transitions === */
+  --transition-fast:   150ms ease;
+  --transition-base:   250ms ease;
+  --transition-slow:   400ms cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* === Z-index === */
+  --z-base:    1;
+  --z-dropdown:100;
+  --z-modal:   200;
+  --z-toast:   300;
+  --z-header:  50;
+
+  /* === Header Height === */
+  --header-height: 64px;
+}
