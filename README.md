@@ -5,6 +5,8 @@
 [![Vite](https://img.shields.io/badge/Vite-v8.1.0-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
 [![Gemini](https://img.shields.io/badge/Gemini_AI-1.5_Flash-4285F4?style=for-the-badge&logo=google-gemini&logoColor=white)](https://deepmind.google/technologies/gemini/)
 
+### 🌐 Live Link: [https://nagrikseva-ai.web.app](https://nagrikseva-ai.web.app)
+
 ---
 
 ## 🌟 Overview
